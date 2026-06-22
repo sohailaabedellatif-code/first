@@ -1,0 +1,7 @@
+#!/bin/bash
+status="7"
+if [ "$status" == "5" ]; then
+ echo "status is equal 5"
+else
+ echo "status is not equal 5"
+fi
